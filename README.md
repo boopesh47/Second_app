@@ -1,8 +1,19 @@
-﻿# AccessMap
+# AccessMap
 
 **AccessMap** is a public accessibility and obstacle reporting platform built with Flutter and Firebase.
 
 > Tagline: *Making Public Spaces Accessible.*
+## Domain
+
+**AccessMap**
+
+## Problem Description & Solution
+
+An accessibility obstacle reporter for public spaces. Users photograph broken ramps, blocked footpaths, missing tactile paving or out-of-order lifts with their location, and the app sends the report to the responsible authority, tracks its status publicly and shows a city-wide fix-rate board. Does not plan routes or travel.
+
+## Application Outcome / Use
+
+Accessibility barriers such as broken ramps or blocked footpaths are reported to the responsible authority with photos and location. Public status tracking and a fix-rate board push for real improvements.
 
 ## 1. Project Introduction
 
